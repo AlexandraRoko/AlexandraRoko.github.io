@@ -1038,3 +1038,364 @@ pre {
   border-radius: 0 !important;
   box-shadow: none !important;
 }
+
+/******************************************************************************
+ * Newspaper theme (2026-12)
+ * Masthead name, double rules, serif body with drop cap, photo taped in,
+ * news as two-column briefs. Colours come from _variables.scss / _themes.scss
+ * (--rule-color, --headline-color, --global-theme-color), so dark mode follows.
+ * Loaded last, so these rules override the Swiss-minimalist rules above.
+ ******************************************************************************/
+
+html,
+body {
+  font-family: $font-serif;
+  font-feature-settings: normal;
+  letter-spacing: 0;
+}
+
+// Links: ink-coloured with a soft blue underline; bright blue on hover.
+a,
+table.table a {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-decoration-color: rgba(22, 115, 230, 0.45);
+  text-underline-offset: 2px;
+
+  &:hover {
+    color: var(--global-theme-color);
+    text-decoration-color: currentColor;
+  }
+}
+
+// ---------- Navbar ----------
+.navbar {
+  border-bottom: 3px double var(--rule-color);
+}
+
+.navbar.navbar-light .navbar-nav .nav-item .nav-link {
+  font-family: $font-sans;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  color: var(--global-theme-color) !important;
+  text-decoration: none !important;
+}
+
+// ---------- Masthead ----------
+.post-header {
+  text-align: center;
+  border-top: 1px solid var(--rule-color);
+  border-bottom: 3px double var(--rule-color);
+  padding: 1.1rem 0 0.8rem;
+  margin-top: 1.6rem;
+
+  .post-title,
+  .post-title .font-weight-bold {
+    font-family: $font-display;
+    font-weight: 900;
+    font-size: clamp(2.4rem, 6.4vw, 4.4rem);
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin-bottom: 0.55rem;
+    color: var(--headline-color);
+  }
+
+  .desc {
+    font-family: $font-sans;
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--headline-color);
+    border-top: 1px solid var(--rule-color);
+    padding-top: 0.5rem;
+
+    a {
+      text-decoration: none;
+    }
+  }
+}
+
+// ---------- Bio: text column | column rule | photo ----------
+.bio-grid {
+  margin-top: 1.4rem;
+}
+
+@media (min-width: 721px) {
+  .bio-grid {
+    grid-template-columns: minmax(0, 1fr) clamp(220px, 30%, 300px);
+    column-gap: 0;
+  }
+
+  .bio-content {
+    padding-right: 2rem;
+    border-right: 1px solid var(--rule-color);
+  }
+
+  .bio-grid > .profile {
+    padding-left: 2rem;
+  }
+}
+
+.profile-lede {
+  font-family: $font-serif;
+  font-size: 1.32rem;
+  line-height: 1.5;
+  margin-top: 0;
+
+  &::first-letter {
+    font-family: $font-display;
+    font-weight: 900;
+    float: left;
+    font-size: 4.1rem;
+    line-height: 0.82;
+    padding: 0.35rem 0.5rem 0 0;
+    color: var(--global-theme-color);
+  }
+}
+
+.profile-rows {
+  border-top: 1px solid var(--rule-color);
+  padding-top: 1rem;
+
+  dt {
+    font-family: $font-sans;
+    font-weight: 800;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: var(--global-theme-color);
+    text-align: left;
+  }
+
+  dd {
+    font-family: $font-serif;
+    font-size: 1rem;
+    border-left: none;
+    padding-left: 0;
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 576px) {
+  .profile-rows {
+    grid-template-columns: 8.5rem 1fr;
+  }
+}
+
+// Photo taped in: white print, slight tilt, strip of tape.
+.bio-grid > .profile {
+  figure {
+    position: relative;
+    background: #fff;
+    padding: 10px 10px 12px;
+    box-shadow: 0 3px 14px rgba(15, 47, 107, 0.16);
+    transform: rotate(-1.6deg);
+    margin-top: 0.6rem;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      width: 96px;
+      height: 26px;
+      transform: translateX(-50%) rotate(2deg);
+      background: var(--tape-color);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+  }
+
+  img {
+    border: none;
+  }
+
+  .more-info {
+    font-family: $font-serif;
+    font-style: italic;
+    font-size: 0.88rem;
+    color: var(--global-text-color);
+    border-bottom: 1px solid var(--rule-color);
+    padding-bottom: 0.6rem;
+    margin-top: 1.1rem;
+  }
+}
+
+// ---------- Section heads (publications, news) ----------
+h2,
+h2#publications {
+  font-family: $font-sans;
+  font-weight: 800;
+  font-size: 0.86rem;
+  letter-spacing: 0.18em;
+  color: var(--headline-color);
+  border-top: 3px solid var(--rule-color);
+  border-bottom: 1px solid var(--rule-color);
+  padding: 0.45rem 0;
+  margin-top: 3.2rem;
+}
+
+// ---------- Unfolding sections ----------
+.more-sections details {
+  border-top: 1px solid var(--rule-color);
+
+  &:first-of-type {
+    border-top: 3px solid var(--rule-color);
+  }
+
+  &:last-of-type {
+    border-bottom: 1px solid var(--rule-color);
+  }
+
+  summary {
+    font-family: $font-display;
+    font-weight: 700;
+    font-size: 1.45rem;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--headline-color);
+    padding: 0.85rem 0;
+
+    &:hover,
+    &:hover .summary-text {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+
+    &::after {
+      font-family: $font-sans;
+      color: var(--headline-color);
+    }
+
+    .cv-pdf-link {
+      font-family: $font-sans;
+      font-weight: 700;
+      border-color: var(--rule-color);
+      color: var(--headline-color);
+    }
+  }
+
+  &[open] > summary {
+    color: var(--headline-color);
+    border-bottom: 1px solid var(--rule-color);
+  }
+}
+
+.more-sections .details-body .cv .card-title,
+.activity-md h3,
+.activity-md h4 {
+  font-family: $font-sans;
+  font-weight: 800 !important;
+  color: var(--headline-color) !important;
+  border-bottom-color: var(--rule-color) !important;
+}
+
+// ---------- Publications ----------
+.publications ol.bibliography li {
+  border-bottom: 1px solid var(--rule-color);
+
+  .title {
+    font-family: $font-display;
+    font-weight: 700;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+    color: var(--headline-color);
+  }
+
+  .author,
+  .periodical {
+    font-family: $font-sans;
+    font-size: 0.85rem;
+  }
+
+  .links a.btn {
+    font-family: $font-sans;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    border: 1px solid var(--rule-color) !important;
+    color: var(--headline-color) !important;
+    background: transparent;
+    text-decoration: none;
+
+    &:hover {
+      background: var(--rule-color) !important;
+      color: var(--global-bg-color) !important;
+    }
+  }
+}
+
+.publications .abbr .preview {
+  border: 1px solid var(--rule-color);
+}
+
+// ---------- News as two-column briefs ----------
+.news {
+  .table-responsive {
+    max-height: none !important;
+    overflow: visible;
+  }
+
+  table,
+  table tbody {
+    display: block;
+  }
+
+  table tbody {
+    column-count: 2;
+    column-gap: 2.4rem;
+    column-rule: 1px solid var(--rule-color);
+  }
+
+  table tr,
+  table tr:first-child {
+    display: block;
+    break-inside: avoid;
+    border-top: none;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding: 0.6rem 0 0.8rem;
+  }
+
+  table th,
+  table td {
+    display: block;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  table th {
+    font-family: $font-sans;
+    font-weight: 800;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+    margin-bottom: 0.25rem;
+  }
+
+  table td {
+    font-size: 0.98rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 720px) {
+  .news table tbody {
+    column-count: 1;
+  }
+}
+
+// ---------- Footer ----------
+footer.fixed-bottom {
+  border-top: 3px double var(--rule-color);
+
+  .container {
+    font-family: $font-sans;
+  }
+}
