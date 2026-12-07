@@ -1041,7 +1041,7 @@ pre {
 
 /******************************************************************************
  * Newspaper theme (2026-12)
- * Masthead name, double rules, serif body with drop cap, photo taped in,
+ * Masthead name, double rules, Franklin text with drop cap, photo taped in,
  * news as two-column briefs. Colours come from _variables.scss / _themes.scss
  * (--rule-color, --headline-color, --global-theme-color), so dark mode follows.
  * Loaded last, so these rules override the Swiss-minimalist rules above.
@@ -1049,7 +1049,7 @@ pre {
 
 html,
 body {
-  font-family: $font-serif;
+  font-family: $font-sans;
   font-feature-settings: normal;
   letter-spacing: 0;
 }
@@ -1143,9 +1143,9 @@ table.table a {
 }
 
 .profile-lede {
-  font-family: $font-serif;
-  font-size: 1.32rem;
-  line-height: 1.5;
+  font-family: $font-sans;
+  font-size: 1.2rem;
+  line-height: 1.55;
   margin-top: 0;
 
   &::first-letter {
@@ -1173,8 +1173,9 @@ table.table a {
   }
 
   dd {
-    font-family: $font-serif;
-    font-size: 1rem;
+    font-family: $font-sans;
+    font-size: 0.96rem;
+    line-height: 1.6;
     border-left: none;
     padding-left: 0;
     margin-left: 0;
@@ -1215,7 +1216,7 @@ table.table a {
   }
 
   .more-info {
-    font-family: $font-serif;
+    font-family: $font-sans;
     font-style: italic;
     font-size: 0.88rem;
     color: var(--global-text-color);
@@ -1252,9 +1253,9 @@ h2#publications {
   }
 
   summary {
-    font-family: $font-display;
+    font-family: $font-sans;
     font-weight: 700;
-    font-size: 1.45rem;
+    font-size: 1.3rem;
     text-transform: none;
     letter-spacing: 0;
     color: var(--headline-color);
@@ -1299,9 +1300,9 @@ h2#publications {
   border-bottom: 1px solid var(--rule-color);
 
   .title {
-    font-family: $font-display;
+    font-family: $font-sans;
     font-weight: 700;
-    font-size: 1.35rem;
+    font-size: 1.18rem;
     line-height: 1.2;
     margin-bottom: 0.35rem;
     color: var(--headline-color);
@@ -1380,8 +1381,8 @@ h2#publications {
   }
 
   table td {
-    font-size: 0.98rem;
-    line-height: 1.5;
+    font-size: 0.96rem;
+    line-height: 1.6;
   }
 }
 

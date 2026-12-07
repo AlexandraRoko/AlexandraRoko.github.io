@@ -49,9 +49,8 @@ $tape-color: rgba(150, 200, 255, 0.7) !default; // tape on the photo
 $hairline-color: rgba(15, 63, 140, 0.2) !default; // light dividers
 
 // Font stack
-$font-serif: "Source Serif 4", Georgia, "Times New Roman", serif !default;          // body text
-$font-display: "Playfair Display", Georgia, "Times New Roman", serif !default;     // name + headlines
-$font-sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif !default;        // labels, nav, buttons
+$font-display: "Playfair Display", Georgia, "Times New Roman", serif !default;     // name (masthead), drop cap
+$font-sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif !default;        // all text: body, headings, labels, nav
 $font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace !default;
 
 // ----- Spark colors (added 2026-05-19) -----
