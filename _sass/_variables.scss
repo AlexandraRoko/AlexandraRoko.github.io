@@ -31,18 +31,27 @@ $grey-900: #212529;
 $white-color: #ffffff !default;
 $black-color: #000000 !default;
 
-// ----- Swiss-minimalist palette (added 2026-05) -----
-// Quiet navy / ink-blue accent, warm cream paper, charcoal ink.
-$paper-color: #fafaf7 !default;        // warm cream background
-$paper-color-dark: #16181c !default;   // dark-mode counterpart
-$ink-color: #1a1a1a !default;          // primary text (charcoal, not pure black)
-$ink-color-muted: #6b6b6b !default;    // secondary text, meta, dates
-$accent-color: #3d6394 !default;       // lighter navy / ink-blue
-$accent-color-dark: #7da3c9 !default;  // dark-mode accent (lighter for contrast)
-$hairline-color: rgba(0, 0, 0, 0.08) !default; // dividers, borders
+// ----- Newspaper palette (2026-12) -----
+// White newsprint, deep-blue ink for rules and headlines, bright blue accent.
+$paper-color: #ffffff !default;        // white paper
+$paper-color-dark: #0d1a2d !default;   // dark-mode paper (deep night blue)
+$ink-color: #13233f !default;          // primary text (blue-black ink)
+$ink-color-muted: #4f6283 !default;    // secondary text, meta, dates
+$ink-color-dark: #e6eefb !default;     // dark-mode text
+$ink-color-muted-dark: #9fb0cc !default; // dark-mode secondary text
+$accent-color: #1673e6 !default;       // bright blue: labels, links on hover, drop cap
+$accent-color-dark: #7ab8ff !default;  // dark-mode accent
+$rule-color: #0f3f8c !default;         // newspaper rules (lines)
+$rule-color-dark: #5a7fb8 !default;
+$headline-color: #0f2f6b !default;     // name, section headlines
+$headline-color-dark: #dbe8ff !default;
+$tape-color: rgba(150, 200, 255, 0.7) !default; // tape on the photo
+$hairline-color: rgba(15, 63, 140, 0.2) !default; // light dividers
 
 // Font stack
-$font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$font-serif: "Source Serif 4", Georgia, "Times New Roman", serif !default;          // body text
+$font-display: "Playfair Display", Georgia, "Times New Roman", serif !default;     // name + headlines
+$font-sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif !default;        // labels, nav, buttons
 $font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace !default;
 
 // ----- Spark colors (added 2026-05-19) -----

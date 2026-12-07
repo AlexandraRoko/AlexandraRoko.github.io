@@ -23,6 +23,10 @@
   --global-newsletter-text-color: #{$black-color};
 
   // Spark accents (figures, callouts, highlights)
+  --rule-color: #{$rule-color};
+  --headline-color: #{$headline-color};
+  --tape-color: #{$tape-color};
+
   --spark-coral: #{$spark-coral};
   --spark-coral-deep: #{$spark-coral-deep};
   --spark-chartreuse: #{$spark-chartreuse};
@@ -78,16 +82,19 @@
 html[data-theme="dark"] {
   --global-bg-color: #{$paper-color-dark};
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #e8e8e3;
-  --global-text-color-light: #9a9a93;
+  --global-text-color: #{$ink-color-dark};
+  --global-text-color-light: #{$ink-color-muted-dark};
   --global-theme-color: #{$accent-color-dark};
   --global-hover-color: #{$accent-color-dark};
   --global-hover-text-color: #{$paper-color-dark};
   --global-footer-bg-color: #{$paper-color-dark};
-  --global-footer-text-color: #9a9a93;
-  --global-footer-link-color: #e8e8e3;
-  --global-distill-app-color: #9a9a93;
-  --global-divider-color: rgba(255, 255, 255, 0.12);
+  --global-footer-text-color: #{$ink-color-muted-dark};
+  --global-footer-link-color: #{$ink-color-dark};
+  --global-distill-app-color: #{$ink-color-muted-dark};
+  --global-divider-color: rgba(255, 255, 255, 0.14);
+  --rule-color: #{$rule-color-dark};
+  --headline-color: #{$headline-color-dark};
+  --tape-color: rgba(122, 184, 255, 0.45);
   --global-card-bg-color: #{$paper-color-dark};
   --global-back-to-top-bg-color: rgba(#{red($white-color)}, #{green($white-color)}, #{blue($white-color)}, 0.5);
   --global-back-to-top-text-color: #{$black-color};
