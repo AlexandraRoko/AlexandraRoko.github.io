@@ -13,6 +13,9 @@
 
 ### Invited talks
 
+2027
+: [GAINS Group](https://www.su.se/english/research/research-catalogue/research-groups/0/gains) at Stockholm Univeristy, Stockholm, Sweden
+
 2025
 : Future of Learning Lab ([René Kizilcec](https://rene.kizilcec.com/)), Cornell University, Ithaca
 
@@ -47,11 +50,17 @@
 
 ### Workshops & programmes
 
+2026
+: Presented and participated at the "Inequalities in working life workshop" hosted by the Department of Sociology and Uppsala Center for Labor Studies, Uppsala University, Sweden, November 26 – 27, 2026
+
+2026
+: Presented and participated at the "3rd Workshop on Wealth inequality, Economic mobility, and Labor markets", Vienna University of Economics and Business (WU), Austria, November 19 – 20, 2026
+
 2024
 : Co-organised the [Computational Social Science & Language Technology](https://sites.google.com/view/css-language-tech-workshop) workshop (SLTC 2024), Linköping University
 
 2024
-: [Population & Social Data Science Summer Incubator Programme](https://www.demogr.mpg.de/en/news_events_6123/news_press_releases_4630/news/population_and_social_data_science_summer_incubator_program_2024_13112), MPIDR, Rostock
+: Participated at the [Population & Social Data Science Summer Incubator Programme](https://www.demogr.mpg.de/en/news_events_6123/news_press_releases_4630/news/population_and_social_data_science_summer_incubator_program_2024_13112), MPIDR, Rostock
 
 2023
 : [MoNAn](https://github.com/stocnet/MoNAn) mobility-networks workshop (Per Block), ETH Zürich
