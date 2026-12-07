@@ -1,6 +1,6 @@
 ---
 layout: post
-title: A long announcement with details
+#title: A long announcement with details
 date: 2025-12-15
 inline: true
 related_posts: false
