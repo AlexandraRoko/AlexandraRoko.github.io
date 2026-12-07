@@ -24,7 +24,7 @@ It can be tempting to picture careers as a clean merit contest: work hard, acqui
 
 <dl class="profile-rows">
   <dt>Research</dt>
-  <dd>(1) Occupational gender segregation, studied with Swedish full-population register data and computational methods. (2) Scholarly mobility and how collaboration networks shape researchers' opportunity space. (3) Experiements on talent recruitment</dd>
+  <dd>(1) Occupational gender segregation, studied with Swedish full-population register data and computational methods. (2) Scholarly mobility and how collaboration networks shape researchers' opportunity space. (3) Experiments on talent recruitment</dd>
 
   <dt>Methods</dt>
   <dd>Social network analysis · agent-based modelling · NLP · large scale register-data · experiments</dd>
@@ -45,6 +45,3 @@ It can be tempting to picture careers as a clean merit contest: work hard, acqui
     </span>
   </dd>
 </dl>
-
-<p class="profile-offhours">
-</p>
